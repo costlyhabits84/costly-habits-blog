@@ -98,7 +98,7 @@ section{padding:38px 0}
 /* footer */
 footer{background:#0f2340;color:#c9d4e6;margin-top:40px;padding:44px 0 30px}
 footer a{color:#ffd9a8;text-decoration:none}
-.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:26px}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:26px}
 footer h4{color:#fff;font-family:"Archivo";margin:0 0 12px;font-size:16px}
 footer ul{list-style:none;margin:0;padding:0} footer li{margin:8px 0} footer li a{min-height:32px;display:inline-flex;align-items:center}
 .disclaimer{border-top:1px solid #2a3b58;margin-top:30px;padding-top:18px;font-size:12.5px;color:#8fa1bb}
@@ -405,12 +405,25 @@ th{background:var(--surface2);font-family:"Archivo"}
   </section>
 </main>
 
+<section class="wrap" id="pinterest" style="margin-top:44px">
+  <h2 style="font-family:'Archivo';font-size:26px;margin:0 0 6px">Follow Costly Habits on Pinterest</h2>
+  <p class="muted" style="margin:0 0 18px">Save these guides to your board — one pin per guide, with the full article behind it.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:16px">
+    <a href="#" onclick="openArticle(1);return false" style="flex:1 1 200px;max-width:260px;text-decoration:none;color:inherit"><img src="pin-50-30-20.jpg" alt="The 50/30/20 Budget That Actually Works" loading="lazy" style="width:100%;height:auto;border-radius:10px;display:block"><span style="display:block;margin-top:8px;font-weight:700;font-size:15px">The 50/30/20 Budget That Actually Works</span></a>
+    <a href="#" onclick="openArticle(2);return false" style="flex:1 1 200px;max-width:260px;text-decoration:none;color:inherit"><img src="pin-save-low-income.jpg" alt="27 Ways to Save Money on a Low Income" loading="lazy" style="width:100%;height:auto;border-radius:10px;display:block"><span style="display:block;margin-top:8px;font-weight:700;font-size:15px">27 Ways to Save Money on a Low Income</span></a>
+    <a href="#" onclick="openArticle(3);return false" style="flex:1 1 200px;max-width:260px;text-decoration:none;color:inherit"><img src="pin-paycheck.jpg" alt="Paycheck to Paycheck? Start Saving Today" loading="lazy" style="width:100%;height:auto;border-radius:10px;display:block"><span style="display:block;margin-top:8px;font-weight:700;font-size:15px">Paycheck to Paycheck? Start Saving Today</span></a>
+    <a href="#" onclick="openArticle(9);return false" style="flex:1 1 200px;max-width:260px;text-decoration:none;color:inherit"><img src="pin-debt-snowball.jpg" alt="Snowball vs Avalanche: Kill $5,000 Debt" loading="lazy" style="width:100%;height:auto;border-radius:10px;display:block"><span style="display:block;margin-top:8px;font-weight:700;font-size:15px">Snowball vs Avalanche: Kill $5,000 Debt</span></a>
+  </div>
+  <p style="margin:18px 0 0"><a href="https://www.pinterest.com/costlyhabits/" target="_blank" rel="noopener" style="display:inline-block;background:#e60023;color:#fff;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none">Follow on Pinterest →</a></p>
+</section>
+
 <footer><div class="wrap">
   <div class="f-grid">
     <div><h4>Costly Habits</h4><p style="margin:0;font-size:14.5px">Small money mistakes. Big costs.<br>Budgeting for beginners, with real numbers.</p></div>
     <div><h4>Clusters</h4><ul><li><a href="#" onclick="filterGo('Budgeting');return false">Budgeting</a></li><li><a href="#" onclick="filterGo('Saving');return false">Saving</a></li><li><a href="#" onclick="filterGo('Debt');return false">Debt</a></li><li><a href="#" onclick="filterGo('Tools');return false">Tools &amp; Apps</a></li></ul></div>
     <div><h4>Site</h4><ul><li><a href="#" onclick="go('guide');return false">Structure &amp; Publish Guide</a></li><li><a href="#" onclick="openArticle(0);return false">Start: Pillar Guide</a></li><li><a href="#" onclick="openArticle(4);return false">Free Template</a></li></ul></div>
     <div><h4>Trust</h4><ul><li><a href="#articles" onclick="go('home')">About &amp; Editorial Policy</a></li><li><a href="#articles" onclick="go('home')">Privacy</a></li><li><a href="#articles" onclick="go('home')">Disclaimer</a></li></ul></div>
+    <div><h4>Follow</h4><ul><li><a href="https://www.pinterest.com/costlyhabits/" target="_blank" rel="noopener">Pinterest</a></li><li><a href="https://www.youtube.com/@TheCostlyHabits" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://facebook.com/people/Costly-Habits/61595249531009/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://costlyhabits.netlify.app/" target="_blank" rel="noopener">Ebooks &amp; Store</a></li></ul></div>
   </div>
   <div class="disclaimer">Costly Habits is educational content, not individual financial, tax or legal advice. Figures marked as research ranges are planning estimates from the sources cited in the Publish Guide, not guarantees of earnings. Affiliate disclosure: some outbound links are affiliate links; we may earn a commission at no extra cost to you. © 2026 Costly Habits.</div>
 </div></footer>
