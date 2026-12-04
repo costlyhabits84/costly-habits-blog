@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="The Costly Habits owner blueprint: site structure, the 16 real guide pages, and the exact Netlify publishing method, step by step.">
+<meta name="description" content="The Costly Habits owner blueprint: site structure, the 17 real guide pages, and the exact Netlify publishing method, step by step.">
 <title>Website Structure &amp; How to Publish on Netlify | Costly Habits</title>
 <link rel="canonical" href="https://costlyhabitsblog.netlify.app/publish-guide.html">
 <meta name="robots" content="noindex, follow">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Costly Habits">
 <meta property="og:url" content="https://costlyhabitsblog.netlify.app/publish-guide.html">
 <meta property="og:title" content="Website Structure &amp; How to Publish on Netlify">
-<meta property="og:description" content="The Costly Habits owner blueprint: site structure, the 16 real guide pages, and the exact Netlify publishing method.">
+<meta property="og:description" content="The Costly Habits owner blueprint: site structure, the 17 real guide pages, and the exact Netlify publishing method.">
 <meta property="og:image" content="https://costlyhabitsblog.netlify.app/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -317,7 +317,7 @@ th{background:var(--surface2);font-family:"Archivo"}
 
   <section class="wrap">
     <div class="sec-head"><h2>1 · The site map — top-blogger structure</h2></div>
-    <p class="muted" style="margin:0 0 16px"><b>Live today:</b> the home page + 16 guide pages (listed in the sitemap below). The category pages in this tree — /budgeting/, /saving/, /debt/, /tools/ — are the next step, not yet built.</p><div class="tree"><ul>
+    <p class="muted" style="margin:0 0 16px"><b>Live today:</b> the home page + 17 guide pages (listed in the sitemap below). The category pages in this tree — /budgeting/, /saving/, /debt/, /tools/ — are the next step, not yet built.</p><div class="tree"><ul>
       <li><b>🏠 Home (/)</b> — Hero + featured pillar → latest posts → free tool → clusters → free download → products → About/trust → newsletter → footer with disclosures
         <ul>
           <li><b>/budgeting/</b> — Category page: pillar guide on top, then all budgeting posts</li>
@@ -348,7 +348,7 @@ th{background:var(--surface2);font-family:"Archivo"}
   <section class="wrap">
     <div class="sec-head"><h2>3 · Publish on Netlify — 3 methods</h2></div>
     <div class="steps">
-      <div class="step"><div class="n">A</div><h3>Drag &amp; Drop — fastest (2 minutes)</h3><ul><li>Go to <b>app.netlify.com</b> → sign up free</li><li>Sites → <b>“Want to deploy a new site without connecting to Git? Drag and drop your site output folder”</b></li><li>Drag the folder containing all the site files (<code>index.html</code>, the 16 guide pages, <code>sam-hero.webp</code>)</li><li>Netlify gives a live URL like <code>costly-habits.netlify.app</code> instantly</li><li>To update: Deploys → drag the folder again</li></ul></div>
+      <div class="step"><div class="n">A</div><h3>Drag &amp; Drop — fastest (2 minutes)</h3><ul><li>Go to <b>app.netlify.com</b> → sign up free</li><li>Sites → <b>“Want to deploy a new site without connecting to Git? Drag and drop your site output folder”</b></li><li>Drag the folder containing all the site files (<code>index.html</code>, the 17 guide pages, <code>sam-hero.webp</code>)</li><li>Netlify gives a live URL like <code>costly-habits.netlify.app</code> instantly</li><li>To update: Deploys → drag the folder again</li></ul></div>
       <div class="step"><div class="n">B</div><h3>GitHub — best for regular posts ★</h3><ul><li>Put the site folder in a GitHub repo</li><li>Netlify → Add new site → Import from Git → pick the repo</li><li>Build command: <i>leave empty</i> (static site) · Publish directory: <code>/</code></li><li>Every push auto-publishes in ~30 seconds</li><li>This is how top static blogs ship daily</li></ul></div>
       <div class="step"><div class="n">C</div><h3>Custom domain + extras</h3><ul><li>Domain management → Add custom domain (e.g. costlyhabits.com — check availability first)</li><li>Add the DNS records Netlify shows; HTTPS is automatic &amp; free</li><li><b>Forms:</b> the free-template form on this page is <i>already wired</i> — <code>name="lead-magnet"</code> + <code>data-netlify="true"</code> + a spam honeypot — so submissions appear in Netlify → Forms the moment the site is deployed (see §4 Automation for email alerts)</li><li>Analytics: Netlify Analytics or Google Analytics tag in <code>&lt;head&gt;</code></li></ul></div>
     </div>
@@ -433,7 +433,7 @@ th{background:var(--surface2);font-family:"Archivo"}
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-n" onclick="copyCode('codeRedir',this)">Copy _redirects</button><button class="btn btn-g" onclick="dlCode('codeRedir','_redirects')">Download _redirects</button></div>
     <p class="muted" style="margin-top:14px">Use one or the other — if both exist, <code>_redirects</code> rules and <code>netlify.toml</code> redirects can coexist, but keeping short links in one file avoids confusion. With the Git setup (step 1), both files deploy automatically with every push.</p>
     <h3 style="margin:28px 0 10px;font-size:20px">robots.txt + sitemap.xml — every guide on its own page</h3>
-    <p class="muted" style="max-width:56em">Each of the 16 guides is now its own real page, with its own URL, title, meta description and BlogPosting schema. The address is <code>/&lt;slug&gt;.html</code> — one flat file per guide, exactly as in the folder structure in §3. These two root files tell search engines the rules and hand them the full list of 17 URLs (home + 16 guides). Drop both in the site root, next to <code>index.html</code>, then submit the sitemap in Google Search Console.</p>
+    <p class="muted" style="max-width:56em">Each of the 17 guides is now its own real page, with its own URL, title, meta description and BlogPosting schema. The address is <code>/&lt;slug&gt;.html</code> — one flat file per guide, exactly as in the folder structure in §3. These two root files tell search engines the rules and hand them the full list of 18 URLs (home + 17 guides). Drop both in the site root, next to <code>index.html</code>, then submit the sitemap in Google Search Console.</p>
     <h3 style="margin:22px 0 10px;font-size:17px">robots.txt — copy it or download it</h3>
     <pre id="codeRobots"># Costly Habits — robots.txt
 # Put this file in the site root, next to index.html.
@@ -493,6 +493,7 @@ Sitemap: https://costlyhabitsblog.netlify.app/sitemap.xml
   &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/chatgpt-prompts-for-budgeting.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
   &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/30-day-no-spend-challenge.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
   &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/stop-impulse-buying.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/christmas-budget-without-debt.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
 &lt;/urlset&gt;
 </pre>
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-n" onclick="copyCode('codeSitemap',this)">Copy sitemap.xml</button><button class="btn btn-g" onclick="dlCode('codeSitemap','sitemap.xml')">Download sitemap.xml</button></div>
