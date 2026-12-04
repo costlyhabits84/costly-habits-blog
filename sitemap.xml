@@ -1,9 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://costlyhabitsblog.netlify.app/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://costlyhabitsblog.netlify.app/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/how-to-budget-for-beginners.html</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/50-30-20-budget-rule.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/save-money-fast-on-a-low-income.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/start-saving-paycheck-to-paycheck.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/monthly-budget-template.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/budgeting-spreadsheets-compared.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/build-an-emergency-fund.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/sinking-funds-for-beginners.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/budget-with-irregular-income.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/debt-snowball-vs-avalanche.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/save-money-for-a-trip.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/best-budgeting-apps-for-beginners.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/monthly-budget-example-2800.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/chatgpt-prompts-for-budgeting.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/30-day-no-spend-challenge.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://costlyhabitsblog.netlify.app/stop-impulse-buying.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
 </urlset>

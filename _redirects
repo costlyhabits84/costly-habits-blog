@@ -1,1 +1,7 @@
-/*  /index.html  200
+# Costly Habits — Netlify redirects
+# Put this file in the site root, next to index.html.
+# Format:  from   to   status
+
+/budget      /            301
+/template    /#articles   301
+/start       /            301

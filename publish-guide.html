@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="The Costly Habits owner blueprint: site structure, the 16 real guide pages, and the exact Netlify publishing method, step by step.">
+<title>Website Structure &amp; How to Publish on Netlify | Costly Habits</title>
+<link rel="canonical" href="https://costlyhabitsblog.netlify.app/publish-guide.html">
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Costly Habits">
+<meta property="og:url" content="https://costlyhabitsblog.netlify.app/publish-guide.html">
+<meta property="og:title" content="Website Structure &amp; How to Publish on Netlify">
+<meta property="og:description" content="The Costly Habits owner blueprint: site structure, the 16 real guide pages, and the exact Netlify publishing method.">
+<meta property="og:image" content="https://costlyhabitsblog.netlify.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Website Structure &amp; How to Publish on Netlify">
+<meta name="twitter:description" content="The Costly Habits owner blueprint: site structure and the Netlify publishing method.">
+<meta name="twitter:image" content="https://costlyhabitsblog.netlify.app/og-image.jpg">
+
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0e2338; --navy2:#162f52; --orange:#e05e1f; --orange-d:#c24e14; --gold:#c9a227;
+  --bg:#fffaf2; --surface:#ffffff; --surface2:#fff3e2; --ink:#17233a; --muted:#5b6779; --line:#eadfce;
+  --green:#1a7a4c; --red:#c0392b; --radius:14px; --shadow:0 10px 30px rgba(15,35,64,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0d1524; --surface:#162238; --surface2:#1c2c47; --ink:#eef2f8; --muted:#a7b3c6; --line:#2a3b58; --navy:#eef2f8; --shadow:0 10px 30px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:"Public Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.disp{font-family:"Archivo",sans-serif;line-height:1.12;letter-spacing:-.02em;margin:0}
+a{color:inherit} button,input,select{font:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;border:0;cursor:pointer;font-weight:700;text-decoration:none;font-size:15px}
+.btn-o{background:var(--orange);color:#fff}.btn-o:hover{background:var(--orange-d)}
+.btn-n{background:var(--navy);color:#fff}@media(prefers-color-scheme:dark){.btn-n{background:var(--orange)}}
+.btn-g{background:transparent;border:2px solid var(--line);color:var(--ink)}
+.chip{min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;font-weight:600;font-size:14px}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}@media(prefers-color-scheme:dark){.chip.on{background:var(--orange);border-color:var(--orange)}}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:5px 10px;border-radius:6px;background:var(--surface2);color:var(--orange-d)}@media(prefers-color-scheme:dark){.tag{color:var(--gold)}}
+.muted{color:var(--muted)} .small{font-size:13px}
+/* header */
+.topbar{background:#0e2338;color:#ffd9a8;font-size:13px;text-align:center;padding:8px 16px;font-weight:600}
+header.site{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Archivo";font-weight:900;font-size:24px;color:#0e2338}
+@media(prefers-color-scheme:dark){.logo{color:#eef2f8}}
+.logo-mark{width:46px;height:46px;display:block;flex:none}
+.logo-mark svg{width:100%;height:100%;display:block}
+.navlinks{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;align-items:center}
+.navlinks a,.navlinks button{min-height:44px;display:inline-flex;align-items:center;padding:8px 13px;border-radius:8px;text-decoration:none;font-weight:600;font-size:16px;background:none;border:0;cursor:pointer;color:var(--ink)}
+.navlinks a:hover,.navlinks button:hover{background:var(--surface2)}
+.navlinks button.active{font-weight:800;color:#0e2338;box-shadow:inset 0 -3px 0 var(--gold);border-radius:0}
+@media(prefers-color-scheme:dark){.navlinks button.active{color:#eef2f8}}
+.navlinks .nav-sub{border-radius:10px;padding:10px 22px;min-height:46px;font-size:16px}
+.navlinks button.nav-sub{background:#c9a227;color:#0e2338}
+.navlinks button.nav-sub:hover{background:#ad8a1d;color:#fff}
+/* hero */
+.hero{padding:42px 0 10px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,62px);font-weight:900}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:34em;margin:18px 0 24px}
+.hero-img{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px}
+.hero-stats b{font-family:"Archivo";font-size:22px;display:block}
+.searchbar{display:flex;gap:8px;max-width:520px}
+.searchbar input{flex:1;min-height:52px;border:1.5px solid var(--line);border-radius:999px;padding:12px 20px;background:var(--surface);color:var(--ink);min-width:0}
+/* Option 2 homepage — clean white hero + goal sorter */
+.btn-gold{background:#c9a227;color:#0e2338}.btn-gold:hover{background:#ad8a1d;color:#fff}
+.btn-line{background:transparent;border:2px solid #0e2338;color:#0e2338}
+.btn-line:hover{background:#0e2338;color:#fff}
+@media(prefers-color-scheme:dark){.btn-line{border-color:#eef2f8;color:#eef2f8}.btn-line:hover{background:#eef2f8;color:#0e2338}}
+.hero-clean{background:#ffffff;border-bottom:1px solid var(--line)}
+@media(prefers-color-scheme:dark){.hero-clean{background:var(--surface)}}
+.hero-center{text-align:center;padding:54px 0 44px}
+.hero-center h1{color:#0e2338;font-size:clamp(36px,5.2vw,60px);font-weight:900}
+@media(prefers-color-scheme:dark){.hero-center h1{color:#eef2f8}}
+.hero-center p.lead{font-size:20px;color:var(--muted);max-width:57em;margin:20px auto 28px}
+.hero-cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:center}
+.starter{background:#ffffff}
+@media(prefers-color-scheme:dark){.starter{background:var(--surface)}}
+.goals-heading{text-align:center;font-family:"Archivo";font-weight:800;letter-spacing:.16em;font-size:clamp(17px,2.3vw,23px);color:#bd961f;margin:0 0 26px}
+.goals8{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.goal-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(15,35,64,.08);padding:30px 18px 26px;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;text-align:center;width:100%;transition:transform .15s, box-shadow .15s}
+.goal-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.goal-ico{width:96px;height:96px;border-radius:50%;background:var(--circ,#eef2f6);display:grid;place-items:center;margin-bottom:10px;flex:none}
+.goal-ico svg{width:50px;height:50px;color:var(--ic,#0e2338)}
+.goal-t{font-family:"Archivo";font-weight:800;font-size:21px;line-height:1.2;color:#0e2338}
+@media(prefers-color-scheme:dark){.goal-t{color:#eef2f8}}
+.goal-s{font-size:14.5px;color:var(--muted)}
+.calc-strip{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+.calc-strip .calc{border:0;box-shadow:none;padding:0;border-radius:0}
+.sidebyside{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.sidecol{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.sidecol h3{font-size:20px;margin-bottom:14px}
+.minirow{display:flex;gap:14px;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 0;cursor:pointer;text-align:left;align-items:flex-start;text-decoration:none;color:inherit}
+.minirow:last-child{border-bottom:0}
+.minirow .mn{font-family:"Archivo";font-weight:900;font-size:20px;color:var(--orange);flex:none;width:38px}
+.minirow b{display:block;font-size:15.5px;line-height:1.35;color:var(--ink)}
+.minirow span{font-size:13px;color:var(--muted)}
+.tpl-preview{background:#fff;color:#17233a;border-radius:10px;padding:18px 20px;margin-top:18px;max-width:420px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.tpl-preview h4{font-family:"Archivo";margin:0 0 10px;font-size:15px;color:#0e2338}
+.tpl-preview table{border:0;font-size:13.5px}
+.tpl-preview td,.tpl-preview th{padding:6px 8px;border-bottom:1px solid #eee}
+.pins{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pin{border:0;border-radius:16px;padding:22px;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;cursor:pointer;text-align:left;color:#fff;width:100%}
+.pin b{font-family:"Archivo";font-size:21px;line-height:1.25}
+.pin span{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+@media(max-width:900px){.goals8{grid-template-columns:1fr 1fr}.pins{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.goals8,.sidebyside,.pins{grid-template-columns:1fr}.pin{min-height:180px}}
+/* sections */
+section{padding:38px 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .15s, box-shadow .15s;text-align:left;padding:0;width:100%;text-decoration:none;color:inherit;font:inherit}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card-art{height:120px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-family:"Archivo";font-weight:800;font-size:28px}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:19px;font-weight:700}
+.card-body p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+.meta{display:flex;gap:12px;font-size:12.5px;color:var(--muted);font-weight:600;flex-wrap:wrap}
+.featured{display:grid;grid-template-columns:1.2fr .8fr;background:var(--navy);color:#fff;border-radius:20px;overflow:hidden}
+@media(prefers-color-scheme:dark){.featured{background:#1c2c47}}
+.featured .f-body{padding:32px}.featured h3{font-size:clamp(24px,3vw,34px);margin:12px 0}
+.featured p{color:#c9d4e6}
+.f-side{background:var(--orange);padding:32px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.f-side b{font-family:"Archivo";font-size:44px;line-height:1}
+/* calculator */
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:30px;box-shadow:var(--shadow)}
+.calc input[type=number]{width:100%;min-height:52px;border:1.5px solid var(--line);border-radius:10px;padding:12px 16px;font-size:18px;font-weight:700;background:var(--bg);color:var(--ink)}
+.bar-row{margin:14px 0}.bar-row label{display:flex;justify-content:space-between;font-weight:700;font-size:14px;margin-bottom:6px}
+.bar{height:16px;border-radius:999px;background:var(--surface2);overflow:hidden}.bar i{display:block;height:100%;border-radius:999px}
+/* clusters / products */
+.clusters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cluster{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.cluster h3{font-size:18px;margin:10px 0 6px}.cluster p{font-size:14px;color:var(--muted);margin:0}
+.cluster .num{font-family:"Archivo";font-weight:900;font-size:30px;color:var(--orange)}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.product .price{font-family:"Archivo";font-size:28px;font-weight:800}
+/* lead magnet + newsletter */
+.leadmag{background:#0e2338;color:#fff;border-radius:20px;padding:36px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+@media(prefers-color-scheme:dark){.leadmag{background:#1c2c47}}
+.leadmag h2{font-size:clamp(24px,3vw,32px)} .leadmag p{color:#c9d4e6}
+.mailrow{display:flex;gap:8px}.mailrow input{flex:1;min-height:52px;border-radius:999px;border:0;padding:12px 20px;min-width:0;color:#17233a}
+/* about */
+.about{display:grid;grid-template-columns:110px 1fr;gap:22px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;align-items:start}
+.avatar{width:110px;height:110px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-family:"Archivo";font-weight:900;font-size:40px}
+/* footer */
+footer{background:#0e2338;color:#c9d4e6;margin-top:40px;padding:44px 0 30px}
+footer a{color:#ffd9a8;text-decoration:none}
+.f-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:26px}
+footer h4{color:#fff;font-family:"Archivo";margin:0 0 12px;font-size:16px}
+footer ul{list-style:none;margin:0;padding:0} footer li{margin:8px 0} footer li a{min-height:32px;display:inline-flex;align-items:center}
+.disclaimer{border-top:1px solid #2a3b58;margin-top:30px;padding-top:18px;font-size:12.5px;color:#8fa1bb}
+/* article reader */
+.reader{max-width:760px;margin:0 auto;padding:30px 20px 10px}
+.reader h1{font-size:clamp(30px,4.6vw,44px);font-weight:900;margin:14px 0}
+.reader .dek{font-family:"Lora",serif;font-size:20px;color:var(--muted)}
+.reader-body{font-family:"Lora",serif;font-size:18.5px}
+.reader-body h2{font-family:"Archivo";font-size:26px;margin:30px 0 10px}
+.reader-body li{margin:7px 0}
+.keybox{background:var(--surface2);border-radius:12px;padding:20px 22px;margin:22px 0;font-family:"Public Sans";font-size:15.5px}
+/* SEO/AEO layout additions */
+.hero-center .eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-d);margin:0 0 14px}
+@media(prefers-color-scheme:dark){.hero-center .eyebrow{color:var(--gold)}}
+.hero-center h1 .kw{box-shadow:inset 0 -.35em 0 rgba(201,162,39,.45);padding:0 .03em}
+.byline{display:flex;align-items:center;gap:12px;margin:26px auto 0;max-width:520px;text-align:left}
+.avatar-sm{width:46px;height:46px;border-radius:50%;background:#0e2338;color:#fff;flex:none;display:grid;place-items:center;font-family:"Archivo";font-weight:800;font-size:15px}
+.byline .who{font-size:14.5px;line-height:1.4}.byline .who b{display:block;font-size:15.5px}.byline .who span{color:var(--muted);font-size:13.5px}
+.trust-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;justify-content:center}
+.tchip{font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 13px;color:var(--muted)}
+.tchip b{color:var(--ink)}
+.answer{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:22px 24px;box-shadow:var(--shadow);margin:30px 0 4px;text-align:left}
+.answer .k{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-d)}
+@media(prefers-color-scheme:dark){.answer .k{color:var(--gold)}}
+.answer h2{font-size:22px;margin:8px 0}
+.answer p{margin:0;color:var(--muted)}.answer p b{color:var(--ink)}
+.cluster-list{display:flex;flex-direction:column;gap:18px}
+.cl-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:0 4px 14px rgba(15,35,64,.05);text-align:left}
+.cl-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.cl-head h3{font-size:21px;font-weight:800}
+.pillar-tag{font-size:10.5px;font-weight:800;letter-spacing:.1em;background:var(--gold);color:#14100a;border-radius:6px;padding:3px 8px;text-transform:uppercase}
+.cl-head .cnt{margin-left:auto;color:var(--muted);font-size:13px;font-weight:700}
+.cl-card .why{color:var(--muted);margin:0 0 12px;font-size:15px}
+.cl-links{display:grid;grid-template-columns:1fr 1fr;gap:2px 26px}
+.cl-links a{display:flex;gap:10px;align-items:baseline;background:none;border:0;padding:9px 8px;border-radius:8px;color:var(--ink);cursor:pointer;text-align:left;font-size:15.5px;width:100%;text-decoration:none}
+.cl-links a:hover{background:var(--surface2)}
+.cl-links .n{font-size:12px;font-weight:800;color:var(--orange-d);flex:none;min-width:44px}
+@media(prefers-color-scheme:dark){.cl-links .n{color:var(--gold)}}
+.cl-links small{display:block;color:var(--muted);font-size:13px}
+.cl-links .pl{font-weight:700}
+.policy{list-style:none;margin:16px 0 0;padding:0}
+.policy li{padding:9px 0 9px 30px;position:relative;border-top:1px solid var(--line);font-size:15.5px}
+.policy li::before{content:"";position:absolute;left:2px;top:16px;width:14px;height:8px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+.faq{max-width:820px;margin:0 auto;text-align:left}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:4px 20px}
+.faq summary{font-family:"Archivo";font-weight:700;font-size:16.5px;cursor:pointer;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--orange-d);flex:none}
+@media(prefers-color-scheme:dark){.faq summary::after{color:var(--gold)}}
+.faq details[open ] summary::after{content:"–"}
+.faq details p{margin:0 0 16px;color:var(--muted)}
+/* article template */
+.crumbs{font-size:13.5px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.crumbs a,.crumbs button{color:var(--muted);background:none;border:0;cursor:pointer;padding:0;font-size:13.5px;text-decoration:underline;text-underline-offset:3px}
+.crumbs .sep{opacity:.5}
+.art-head{max-width:820px}
+.art-head h1{font-size:clamp(30px,4.6vw,44px);font-weight:900;margin:14px 0 10px}
+.art-meta{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:18px 0 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.art-meta b{color:var(--ink)}
+.direct{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:22px 24px;margin:24px 0 6px;box-shadow:var(--shadow);max-width:820px}
+.direct .k{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-d)}
+@media(prefers-color-scheme:dark){.direct .k{color:var(--gold)}}
+.direct p{font-family:"Lora",serif;font-size:18.5px;margin:10px 0 0}
+.art-grid{display:grid;grid-template-columns:225px minmax(0,1fr) 290px;gap:34px;align-items:start;margin-top:16px}
+.toc{position:sticky;top:96px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.toc h4{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px;color:var(--muted)}
+.toc a{display:block;padding:8px 6px;text-decoration:none;color:var(--ink);font-size:14px;border-radius:6px;line-height:1.35}
+.toc a:hover{background:var(--surface2)}
+.side-stack{position:sticky;top:96px}
+.side-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px;text-align:left}
+.side-card h4{font-family:"Archivo";font-size:16px;margin:0 0 8px}
+.side-card p{font-size:14px;color:var(--muted);margin:0 0 12px}
+.side-card a.rel,.side-card span.rel{display:block;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:10px 0;text-align:left;cursor:pointer;color:var(--ink);font-size:14.5px;font-weight:600;text-decoration:none}
+.side-card a.rel:hover{color:var(--orange-d)}
+.side-card span.rel.cur{color:var(--muted);cursor:default;font-weight:700}
+.pin{text-decoration:none}
+.about-trust{grid-template-columns:300px 1fr;align-items:center}
+@media(max-width:640px){.about-trust{grid-template-columns:1fr}.about-trust img{max-width:340px}}
+.follow-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
+@media(max-width:1020px){.art-grid{grid-template-columns:1fr}.toc,.side-stack{position:static}.cl-links{grid-template-columns:1fr}}
+.backbtn{min-height:44px}
+/* guide */
+.guide-hero{padding:36px 0 6px}
+.tree{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;font-size:15px;overflow-x:auto}
+.tree ul{list-style:none;margin:0;padding-left:22px;border-left:2px dashed var(--line)}
+.tree>ul{border:0;padding:0}.tree li{margin:9px 0}.tree b{font-family:"Archivo"}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-family:"Archivo";font-weight:900;font-size:19px;margin-bottom:12px}
+.step h3{font-size:18px;margin-bottom:8px}.step p,.step li{font-size:14.5px;color:var(--muted)} .step ul{padding-left:18px;margin:8px 0}
+code,pre{font-family:ui-monospace,Menlo,monospace}
+pre{background:#0e2338;color:#ffd9a8;border-radius:12px;padding:18px;overflow-x:auto;font-size:13.5px;line-height:1.55}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14.5px}.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--surface2);font-family:"Archivo"}
+.checklist{list-style:none;padding:0}.checklist li{padding:12px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:8px 0;font-size:15px}
+.checklist li::before{content:"☐ ";font-weight:800;color:var(--orange)}
+.view{display:none}.view.on{display:block}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:#0e2338;color:#fff;padding:14px 22px;border-radius:999px;font-weight:600;z-index:99;transition:transform .3s;max-width:92vw;text-align:center;font-size:14.5px}
+.toast.show{transform:translateX(-50%) translateY(0)}
+@media(max-width:900px){.grid,.steps{grid-template-columns:1fr 1fr}.clusters{grid-template-columns:1fr 1fr}.f-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+  .nav{flex-wrap:wrap;gap:8px}
+  .logo{font-size:20px;white-space:nowrap}
+  .navlinks{margin-left:0;width:100%;flex-wrap:wrap;gap:2px}
+  .hero-grid,.calc,.leadmag,.featured{grid-template-columns:1fr}
+  .grid,.products,.steps{grid-template-columns:1fr}
+  .navlinks a,.navlinks button{padding:8px 9px;font-size:14px}
+  .logo small{display:none}.about{grid-template-columns:1fr}.mailrow{flex-direction:column}
+  .searchbar{flex-direction:column}.searchbar .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* static-site additions: anchors used where the SPA used buttons */
+.goal-card{text-decoration:none;color:inherit}
+.navlinks a.active{font-weight:800;color:#0e2338;box-shadow:inset 0 -3px 0 var(--gold);border-radius:0}
+@media (prefers-color-scheme:dark){.navlinks a.active{color:#eef2f8}}
+.navlinks a.nav-sub{background:#c9a227;color:#0e2338}
+.navlinks a.nav-sub:hover{background:#ad8a1d;color:#fff}
+.about img{width:100%;height:auto;border-radius:12px;display:block}
+.tldr{background:var(--surface2);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:20px 22px;margin:24px 0 6px;max-width:820px}
+.tldr .k{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-d)}
+@media (prefers-color-scheme:dark){.tldr .k{color:var(--gold)}}
+.tldr p{font-family:'Lora',serif;font-size:17.5px;margin:8px 0 0}
+.sources{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;font-size:15px;color:var(--muted)}
+.sources b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="topbar">Free: the 1-page Monthly Budget Template — enter your email below and we’ll send it to you ↓</div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="/"><span class="logo-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="16.5" fill="none" stroke="#c9a227" stroke-width="3.5"/><circle cx="20" cy="20" r="10.5" fill="none" stroke="#c9a227" stroke-width="2.5"/><text x="20" y="26.5" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="15" fill="#c9a227">$</text><circle cx="34.5" cy="34.5" r="9.5" fill="#c9a227"/><path d="M30.8 34.6l2.6 2.6 4.8-5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Costly Habits</span></a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="/#articles">Blog</a>
+      <a href="/#goals">Goals</a>
+      <a href="/#calcstrip">Tools</a>
+      <a href="/#about">About</a>
+      <a href="/#contact">Contact</a>
+      <a class="btn btn-gold nav-sub" href="/#leadmagnet">Subscribe</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+  <div class="wrap guide-hero">
+    <a class="btn btn-g backbtn" href="/">← Back to blog</a>
+    <span class="tag" style="margin-left:10px">For Hassan · Owner’s blueprint</span>
+    <h1 style="font-size:clamp(32px,4.6vw,48px);font-weight:900;margin:16px 0 10px">Website structure &amp; how to publish on Netlify</h1>
+    <p class="muted" style="font-size:18px;max-width:46em">This page is the blueprint you asked for: how a top-blogger website is structured, how this Costly Habits site follows that structure, and the exact Netlify publishing method — step by step.</p>
+  </div>
+
+  <section class="wrap">
+    <div class="sec-head"><h2>1 · The site map — top-blogger structure</h2></div>
+    <p class="muted" style="margin:0 0 16px"><b>Live today:</b> the home page + 16 guide pages (listed in the sitemap below). The category pages in this tree — /budgeting/, /saving/, /debt/, /tools/ — are the next step, not yet built.</p><div class="tree"><ul>
+      <li><b>🏠 Home (/)</b> — Hero + featured pillar → latest posts → free tool → clusters → free download → products → About/trust → newsletter → footer with disclosures
+        <ul>
+          <li><b>/budgeting/</b> — Category page: pillar guide on top, then all budgeting posts</li>
+          <li><b>/saving/</b> — Category page: emergency fund &amp; sinking funds cluster</li>
+          <li><b>/debt/</b> — Category page: payoff methods, shown with real numbers</li>
+          <li><b>/tools/</b> — Reviews &amp; templates: spreadsheets, apps (affiliate income lives here)</li>
+          <li><b>/about/</b> — Author story, limits, editorial policy — <i>required</i> for finance (Google YMYL / E-E-A-T)</li>
+          <li><b>/shop/</b> — Own products: planner, spreadsheet, ebook</li>
+          <li><b>/contact/ · /privacy/ · /disclaimer/</b> — Trust pages every top blog carries</li>
+        </ul></li>
+      <li><b>Every article page</b> — Title → author + date → key takeaways box → content with real numbers/screenshots → free template box → related posts (internal links to pillar + 2–3 siblings) → disclosure</li>
+    </ul></div>
+    <p class="muted" style="margin-top:14px">Why this shape wins: one pillar + 4 tight clusters is how Google learns “this site = budgeting authority.” Research finding: 30–50 focused posts on <i>one</i> topic is the tipping point — 30 posts across 10 topics is just 10 weak groups. Cadence: 3 posts/week → 30 in ~10 weeks, 50 by month 4.</p>
+  </section>
+
+  <section class="wrap">
+    <div class="sec-head"><h2>2 · Netlify vs WordPress — honest note first</h2></div>
+    <div style="overflow-x:auto"><table>
+      <tr><th></th><th>This site — Static on Netlify (what you asked for)</th><th>WordPress.org on Hostinger (research recommendation)</th></tr>
+      <tr><td><b>Cost</b></td><td>Free tier to start; custom domain ~$10–15/yr</td><td>~$96–144 in year 1 (hosting + domain, 48-month plan)</td></tr>
+      <tr><td><b>Publishing a post</b></td><td>Add an HTML file / edit, re-deploy (2 min, guide below)</td><td>Write in editor, press Publish — easiest for 3 posts/week</td></tr>
+      <tr><td><b>Speed &amp; security</b></td><td>Fastest possible, nothing to hack, no updates</td><td>Needs updates, plugins, backups</td></tr>
+      <tr><td><b>Best for</b></td><td>Launch now, validate the niche, landing + first guides</td><td>Long-term 50+ post SEO blog</td></tr>
+    </table></div>
+    <p class="muted" style="margin-top:12px">Practical path: launch this design on Netlify today (free), publish the first guides, and move the same structure/design to WordPress when posting volume makes the editor worth it. The structure above works identically on both.</p>
+  </section>
+
+  <section class="wrap">
+    <div class="sec-head"><h2>3 · Publish on Netlify — 3 methods</h2></div>
+    <div class="steps">
+      <div class="step"><div class="n">A</div><h3>Drag &amp; Drop — fastest (2 minutes)</h3><ul><li>Go to <b>app.netlify.com</b> → sign up free</li><li>Sites → <b>“Want to deploy a new site without connecting to Git? Drag and drop your site output folder”</b></li><li>Drag the folder containing all the site files (<code>index.html</code>, the 16 guide pages, <code>sam-hero.webp</code>)</li><li>Netlify gives a live URL like <code>costly-habits.netlify.app</code> instantly</li><li>To update: Deploys → drag the folder again</li></ul></div>
+      <div class="step"><div class="n">B</div><h3>GitHub — best for regular posts ★</h3><ul><li>Put the site folder in a GitHub repo</li><li>Netlify → Add new site → Import from Git → pick the repo</li><li>Build command: <i>leave empty</i> (static site) · Publish directory: <code>/</code></li><li>Every push auto-publishes in ~30 seconds</li><li>This is how top static blogs ship daily</li></ul></div>
+      <div class="step"><div class="n">C</div><h3>Custom domain + extras</h3><ul><li>Domain management → Add custom domain (e.g. costlyhabits.com — check availability first)</li><li>Add the DNS records Netlify shows; HTTPS is automatic &amp; free</li><li><b>Forms:</b> the free-template form on this page is <i>already wired</i> — <code>name="lead-magnet"</code> + <code>data-netlify="true"</code> + a spam honeypot — so submissions appear in Netlify → Forms the moment the site is deployed (see §4 Automation for email alerts)</li><li>Analytics: Netlify Analytics or Google Analytics tag in <code>&lt;head&gt;</code></li></ul></div>
+    </div>
+    <h3 style="margin:26px 0 10px;font-size:20px">Folder structure Netlify expects</h3>
+    <pre>costly-habits-blog/   ← all files flat, in the site root
+├── index.html            ← home page (Goal Sorter design)
+├── og-image.jpg          ← social share image (1200×630)
+├── sam-hero.webp         ← Sam illustration (About section)
+├── robots.txt            ← crawler rules + sitemap pointer
+├── sitemap.xml           ← all 17 pages
+├── netlify.toml          ← headers + short links
+├── _redirects            ← short links (no SPA fallback)
+├── publish-guide.html    ← this blueprint
+├── how-to-budget-for-beginners.html   ← pillar guide
+├── 50-30-20-budget-rule.html
+└── … (one flat file per guide, 16 total)</pre>
+    <h3 style="margin:26px 0 10px;font-size:20px">Adding a new post (static workflow)</h3>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Copy</h3><p>Duplicate an existing guide file, rename it to the new slug (e.g. <code>sinking-funds-for-beginners.html</code>).</p></div>
+      <div class="step"><div class="n">2</div><h3>Write</h3><p>Replace title, date, takeaways and body. 1,500–2,500 words, real numbers, link to the pillar + 2–3 sibling posts.</p></div>
+      <div class="step"><div class="n">3</div><h3>Publish</h3><p>Add its card to the home page, then drag-drop again or push to GitHub. Live in under a minute.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="sec-head"><h2>4 · Automation on Netlify — set it once, it runs itself</h2></div>
+    <p class="muted" style="max-width:52em">This is the “automation from Netlify directly” part. Netlify is not just a place to drop files — once the site is connected to Git, publishing, previews, form alerts and rebuilds all happen on their own. One honest limit up front: Netlify has <b>no built-in timer</b>, so scheduled rebuilds use a free external cron service to call a Netlify build hook (step 4 below). Everything else is 100% inside Netlify.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Auto-deploy from Git — publish by pushing</h3><ul><li>Netlify → Add new site → Import from Git → pick your GitHub repo (Method B above)</li><li>Build command: <i>empty</i> · Publish directory: <code>/</code> — this is a static site, there is nothing to compile</li><li>From then on, <b>every push to the main branch publishes automatically</b> in ~30 seconds — new post, price fix, typo, anything</li><li>A failed deploy never takes the live site down: Netlify keeps serving the last good version</li></ul></div>
+      <div class="step"><div class="n">2</div><h3>Deploy Previews &amp; branch deploys</h3><ul><li>Every pull request gets its <b>own preview URL</b> automatically — check a new article on your phone before it goes live, then merge to publish</li><li>Turn on <b>Branch deploys</b> (Site settings → Build &amp; deploy → Continuous deployment) to keep a permanent <code>staging</code> branch live as a test copy of the blog</li><li>Deploys tab → any old deploy → <b>“Publish deploy”</b> = one-click rollback to any earlier version</li></ul></div>
+      <div class="step"><div class="n">3</div><h3>Form notifications — emails collect themselves</h3><ul><li>The home-page form is already wired for Netlify Forms: <code>name="lead-magnet"</code>, <code>data-netlify="true"</code>, a hidden <code>form-name</code> field and a <code>bot-field</code> honeypot that silently drops spam bots</li><li>Submissions land in <b>Netlify → Forms → lead-magnet</b> the moment the site is live — exportable as CSV any time</li><li>Site settings → Forms → <b>Form notifications</b> → Add notification → Email: every new signup is emailed to you automatically, no code</li><li>Want them in a spreadsheet or Mailchimp/ConvertKit? Add an <b>outgoing webhook</b> notification instead and point it at Zapier/Make</li></ul></div>
+      <div class="step"><div class="n">4</div><h3>Scheduled rebuilds — via a build hook</h3><ul><li>Site settings → Build &amp; deploy → <b>Build hooks</b> → Add build hook (name it “Weekly rebuild”) → Netlify gives you a private URL</li><li>Opening that URL = a full redeploy. So put it on a timer: free <b>cron-job.org</b> (or a GitHub Actions <code>schedule:</code> workflow with one <code>curl</code> line) calls it weekly</li><li>Why schedule a static site at all? To refresh date-stamped content, re-run form detection after edits, and keep a clean deploy history</li><li>Keep the hook URL private — anyone who has it can trigger a rebuild (harmless, but it is yours)</li></ul></div>
+      <div class="step"><div class="n">5</div><h3>Redirects &amp; headers — two small files</h3><ul><li>Drop <code>netlify.toml</code> and/or <code>_redirects</code> in the site root, next to <code>index.html</code> — ready-made versions are below, with Copy and Download buttons</li><li>They give you short links (<code>/budget</code>, <code>/template</code>), long caching for images, and basic security headers — set once, applied to every deploy automatically</li><li>Change a redirect later = edit the file, push, done. No dashboard clicking</li></ul></div>
+      <div class="step"><div class="n">6</div><h3>What automation can’t do here</h3><ul><li>This page is a <b>static snapshot</b>: the automation above runs on your Netlify copy of the site, not inside this preview</li><li>The form only <i>delivers</i> on the live Netlify site — in this preview the submit button shows an honest error instead of pretending</li><li>Sending the actual template email to each signup is the Form notification (to you) plus your email tool’s welcome automation (ConvertKit/Mailchimp) — Netlify collects, the email tool sends</li></ul></div>
+    </div>
+    <h3 style="margin:28px 0 10px;font-size:20px">netlify.toml — copy it or download it</h3>
+    <pre id="codeToml"># Costly Habits — Netlify configuration
+# Put this file in the site root, next to index.html.
+
+[build]
+  publish = &quot;.&quot;
+  command = &quot;&quot;        # static site — nothing to build
+
+# Cache images for a year; HTML stays fresh
+[[headers]]
+  for = &quot;/sam-hero.webp&quot;
+  [headers.values]
+    Cache-Control = &quot;public, max-age=31536000, immutable&quot;
+
+[[headers]]
+  for = &quot;/og-image.jpg&quot;
+  [headers.values]
+    Cache-Control = &quot;public, max-age=31536000, immutable&quot;
+
+[[headers]]
+  for = &quot;/*&quot;
+  [headers.values]
+    X-Content-Type-Options = &quot;nosniff&quot;
+    Referrer-Policy = &quot;strict-origin-when-cross-origin&quot;
+
+# Short, shareable links
+[[redirects]]
+  from = &quot;/budget&quot;
+  to = &quot;/&quot;
+  status = 301
+
+[[redirects]]
+  from = &quot;/template&quot;
+  to = &quot;/#articles&quot;
+  status = 301
+</pre>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-n" onclick="copyCode('codeToml',this)">Copy netlify.toml</button><button class="btn btn-g" onclick="dlCode('codeToml','netlify.toml')">Download netlify.toml</button></div>
+    <h3 style="margin:28px 0 10px;font-size:20px">_redirects — the plain-text alternative</h3>
+    <pre id="codeRedir"># Costly Habits — Netlify redirects
+# Put this file in the site root, next to index.html.
+# Format:  from   to   status
+
+/budget      /            301
+/template    /#articles   301
+/start       /            301
+</pre>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-n" onclick="copyCode('codeRedir',this)">Copy _redirects</button><button class="btn btn-g" onclick="dlCode('codeRedir','_redirects')">Download _redirects</button></div>
+    <p class="muted" style="margin-top:14px">Use one or the other — if both exist, <code>_redirects</code> rules and <code>netlify.toml</code> redirects can coexist, but keeping short links in one file avoids confusion. With the Git setup (step 1), both files deploy automatically with every push.</p>
+    <h3 style="margin:28px 0 10px;font-size:20px">robots.txt + sitemap.xml — every guide on its own page</h3>
+    <p class="muted" style="max-width:56em">Each of the 16 guides is now its own real page, with its own URL, title, meta description and BlogPosting schema. The address is <code>/&lt;slug&gt;.html</code> — one flat file per guide, exactly as in the folder structure in §3. These two root files tell search engines the rules and hand them the full list of 17 URLs (home + 16 guides). Drop both in the site root, next to <code>index.html</code>, then submit the sitemap in Google Search Console.</p>
+    <h3 style="margin:22px 0 10px;font-size:17px">robots.txt — copy it or download it</h3>
+    <pre id="codeRobots"># Costly Habits — robots.txt
+# Put this file in the site root, next to index.html.
+
+# Search + AI-search crawlers: welcome
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# AI training crawlers: blocked
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+Sitemap: https://costlyhabitsblog.netlify.app/sitemap.xml
+</pre>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-n" onclick="copyCode('codeRobots',this)">Copy robots.txt</button><button class="btn btn-g" onclick="dlCode('codeRobots','robots.txt')">Download robots.txt</button></div>
+    <h3 style="margin:22px 0 10px;font-size:17px">sitemap.xml — all 17 pages, copy it or download it</h3>
+    <pre id="codeSitemap">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;urlset xmlns=&quot;http://www.sitemaps.org/schemas/sitemap/0.9&quot;&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;1.0&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/how-to-budget-for-beginners.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.9&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/50-30-20-budget-rule.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/save-money-fast-on-a-low-income.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/start-saving-paycheck-to-paycheck.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/monthly-budget-template.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/budgeting-spreadsheets-compared.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/build-an-emergency-fund.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/sinking-funds-for-beginners.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/budget-with-irregular-income.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/debt-snowball-vs-avalanche.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/save-money-for-a-trip.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/best-budgeting-apps-for-beginners.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/monthly-budget-example-2800.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/chatgpt-prompts-for-budgeting.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/30-day-no-spend-challenge.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://costlyhabitsblog.netlify.app/stop-impulse-buying.html&lt;/loc&gt;&lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;&lt;priority&gt;0.8&lt;/priority&gt;&lt;/url&gt;
+&lt;/urlset&gt;
+</pre>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-n" onclick="copyCode('codeSitemap',this)">Copy sitemap.xml</button><button class="btn btn-g" onclick="dlCode('codeSitemap','sitemap.xml')">Download sitemap.xml</button></div>
+  </section>
+
+  <section class="wrap">
+    <div class="sec-head"><h2>5 · Before-you-publish checklist</h2></div>
+    <ul class="checklist">
+      <li>Author bio + About page live (finance = YMYL; anonymous finance advice does not rank)</li>
+      <li>Disclaimer + affiliate disclosure on every article, near the links — not buried</li>
+      <li>Every rate/limit sourced and date-stamped; a schedule to update stale posts</li>
+      <li>Free template form wired to Netlify Forms (already done on this page) and tested with one real submission on the live site; email notification switched on under Form notifications — email list starts day 1, don’t wait for Google</li>
+      <li>Automation switched on: Git auto-deploy connected, Deploy Previews on, build hook created if you want scheduled rebuilds, netlify.toml / _redirects in the site root</li>
+      <li>Google Search Console connected; sitemap submitted</li>
+      <li>First 16 articles published in the order shown on the home page — pillar first</li>
+      <li>Payments ready for non-US reality: Payoneer is the standard route from Pakistan (PayPal/Stripe don’t operate there)</li>
+    </ul>
+    <p class="small muted">Sources (Dec 2026 niche research): RPM ranges — Mediavine/Raptive via EarnifyHub &amp; Pubsleuth ($25–$50 planning range for personal finance); search volumes — BoardBooster US data, Oct 2026 (“budgeting template” 33,100/mo, “budgeting apps” 110,000/mo); topical authority 30–50 posts — NewsTrendsGo / PushLeads synthesis of Google guidance; product prices — Elite Engines / Productive Blogging survey. Full hedges: keyword difficulty for the long-tails was <i>not</i> verified in Ahrefs/Semrush — check before committing a post to a keyword.</p>
+  </section>
+
+</main>
+<footer id="contact"><div class="wrap">
+  <div class="f-grid">
+    <div><h4>Costly Habits</h4><p style="margin:0;font-size:14.5px">Small money mistakes. Big costs.<br>Budgeting for beginners, with real numbers.</p><div class="follow-links"><a href="https://www.pinterest.com/costlyhabits/" target="_blank" rel="noopener">Pinterest</a><a href="https://www.youtube.com/@TheCostlyHabits" target="_blank" rel="noopener">YouTube</a><a href="https://facebook.com/people/Costly-Habits/61595249531009/" target="_blank" rel="noopener">Facebook</a></div></div>
+    <div><h4>Clusters</h4><ul><li><a href="/#articles" data-filter="Budgeting">Budgeting</a></li><li><a href="/#articles" data-filter="Saving">Saving</a></li><li><a href="/#articles" data-filter="Debt">Debt</a></li><li><a href="/#articles" data-filter="Tools">Tools &amp; Apps</a></li></ul></div>
+    <div><h4>Site</h4><ul><li><a href="/publish-guide.html">Structure &amp; Publish Guide</a></li><li><a href="/how-to-budget-for-beginners.html">Start: Pillar Guide</a></li><li><a href="/monthly-budget-template.html">Free Template</a></li></ul></div>
+    <div><h4>Trust</h4><ul><li><a href="/#about">About &amp; Editorial Policy</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/#contact">Disclaimer</a></li></ul></div>
+  </div>
+  <div class="disclaimer">Costly Habits is educational content, not individual financial, tax or legal advice. Figures marked as research ranges are planning estimates from the sources cited in the Publish Guide, not guarantees of earnings. Affiliate disclosure: some outbound links are affiliate links; we may earn a commission at no extra cost to you. © 2026 Costly Habits.</div>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},3400)}
+function copyCode(id,btn){var t=document.getElementById(id).textContent;function done(){var o=btn.textContent;btn.textContent='Copied \u2713';setTimeout(function(){btn.textContent=o},1800)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(function(){fallback()})}else{fallback()}function fallback(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(err){toast('Copy failed \u2014 select the code and copy it manually.')}document.body.removeChild(ta)}}
+function dlCode(id,name){var t=document.getElementById(id).textContent;var b=new Blob([t],{type:'text/plain'});var u=URL.createObjectURL(b);var a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(u)},800);toast('Downloaded '+name+' \u2014 put it in the site root, next to index.html.')}
+</script>
+</body>
+</html>

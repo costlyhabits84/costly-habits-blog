@@ -1,6 +1,10 @@
-# Costly Habits - robots.txt
-# Search + AI-answer crawlers: allowed. Training crawlers: blocked.
-# (aeo-geo skill, balanced config for a publisher/blog)
+# Costly Habits — robots.txt
+# Put this file in the site root, next to index.html.
+
+# Search + AI-search crawlers: welcome
+User-agent: *
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -13,12 +17,7 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
+# AI training crawlers: blocked
 User-agent: GPTBot
 Disallow: /
 
@@ -33,8 +32,5 @@ Disallow: /
 
 User-agent: FacebookBot
 Disallow: /
-
-User-agent: *
-Allow: /
 
 Sitemap: https://costlyhabitsblog.netlify.app/sitemap.xml
