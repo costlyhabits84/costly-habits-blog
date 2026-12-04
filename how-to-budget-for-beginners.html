@@ -73,9 +73,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0e2338; --navy2:#162f52; --orange:#e05e1f; --orange-d:#c24e14; --gold:#c9a227;
+  --navy:#0e2338; --navy2:#162f52; --gold-d:#ad8a1d;  --gold:#c9a227;
   --bg:#fffaf2; --surface:#ffffff; --surface2:#fff3e2; --ink:#17233a; --muted:#5b6779; --line:#eadfce;
-  --green:#1a7a4c; --red:#c0392b; --radius:14px; --shadow:0 10px 30px rgba(15,35,64,.10);
+    --radius:14px; --shadow:0 10px 30px rgba(15,35,64,.10);
 }
 @media (prefers-color-scheme: dark){
   :root{ --bg:#0d1524; --surface:#162238; --surface2:#1c2c47; --ink:#eef2f8; --muted:#a7b3c6; --line:#2a3b58; --navy:#eef2f8; --shadow:0 10px 30px rgba(0,0,0,.35); }
@@ -87,15 +87,15 @@ a{color:inherit} button,input,select{font:inherit}
 img{max-width:100%;display:block}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;border:0;cursor:pointer;font-weight:700;text-decoration:none;font-size:15px}
-.btn-o{background:var(--orange);color:#fff}.btn-o:hover{background:var(--orange-d)}
-.btn-n{background:var(--navy);color:#fff}@media(prefers-color-scheme:dark){.btn-n{background:var(--orange)}}
+.btn-o{background:var(--gold);color:#0e2338}.btn-o:hover{background:var(--gold-d)}
+.btn-n{background:var(--navy);color:#fff}@media(prefers-color-scheme:dark){.btn-n{background:var(--gold)}}
 .btn-g{background:transparent;border:2px solid var(--line);color:var(--ink)}
 .chip{min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;font-weight:600;font-size:14px}
-.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}@media(prefers-color-scheme:dark){.chip.on{background:var(--orange);border-color:var(--orange)}}
-.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:5px 10px;border-radius:6px;background:var(--surface2);color:var(--orange-d)}@media(prefers-color-scheme:dark){.tag{color:var(--gold)}}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}@media(prefers-color-scheme:dark){.chip.on{background:var(--gold);border-color:var(--gold)}}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:5px 10px;border-radius:6px;background:var(--surface2);color:var(--gold-d)}@media(prefers-color-scheme:dark){.tag{color:var(--gold)}}
 .muted{color:var(--muted)} .small{font-size:13px}
 /* header */
-.topbar{background:#0e2338;color:#ffd9a8;font-size:13px;text-align:center;padding:8px 16px;font-weight:600}
+
 header.site{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:18px;padding:12px 0}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Archivo";font-weight:900;font-size:24px;color:#0e2338}
@@ -114,7 +114,7 @@ header.site{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:
 .hero{padding:42px 0 10px}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
 .hero h1{font-size:clamp(38px,5.4vw,62px);font-weight:900}
-.hero h1 em{font-style:normal;color:var(--orange)}
+.hero h1 em{font-style:normal;color:var(--gold)}
 .hero p.lead{font-size:19px;color:var(--muted);max-width:34em;margin:18px 0 24px}
 .hero-img{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
 .hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px}
@@ -151,7 +151,7 @@ header.site{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:
 .sidecol h3{font-size:20px;margin-bottom:14px}
 .minirow{display:flex;gap:14px;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 0;cursor:pointer;text-align:left;align-items:flex-start;text-decoration:none;color:inherit}
 .minirow:last-child{border-bottom:0}
-.minirow .mn{font-family:"Archivo";font-weight:900;font-size:20px;color:var(--orange);flex:none;width:38px}
+.minirow .mn{font-family:"Archivo";font-weight:900;font-size:20px;color:var(--gold);flex:none;width:38px}
 .minirow b{display:block;font-size:15.5px;line-height:1.35;color:var(--ink)}
 .minirow span{font-size:13px;color:var(--muted)}
 .tpl-preview{background:#fff;color:#17233a;border-radius:10px;padding:18px 20px;margin-top:18px;max-width:420px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
@@ -173,7 +173,7 @@ section{padding:38px 0}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .15s, box-shadow .15s;text-align:left;padding:0;width:100%;text-decoration:none;color:inherit;font:inherit}
 .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.card-art{height:120px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-family:"Archivo";font-weight:800;font-size:28px}
+.card-art{height:120px;display:flex;align-items:flex-end;padding:14px;color:#c9a227;font-family:"Archivo";font-weight:800;font-size:28px}
 .card-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card-body h3{font-size:19px;font-weight:700}
 .card-body p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
@@ -182,7 +182,7 @@ section{padding:38px 0}
 @media(prefers-color-scheme:dark){.featured{background:#1c2c47}}
 .featured .f-body{padding:32px}.featured h3{font-size:clamp(24px,3vw,34px);margin:12px 0}
 .featured p{color:#c9d4e6}
-.f-side{background:var(--orange);padding:32px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.f-side{background:var(--navy);padding:32px;display:flex;flex-direction:column;justify-content:center;gap:10px}
 .f-side b{font-family:"Archivo";font-size:44px;line-height:1}
 /* calculator */
 .calc{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:30px;box-shadow:var(--shadow)}
@@ -193,7 +193,7 @@ section{padding:38px 0}
 .clusters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .cluster{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
 .cluster h3{font-size:18px;margin:10px 0 6px}.cluster p{font-size:14px;color:var(--muted);margin:0}
-.cluster .num{font-family:"Archivo";font-weight:900;font-size:30px;color:var(--orange)}
+.cluster .num{font-family:"Archivo";font-weight:900;font-size:30px;color:var(--gold)}
 .products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .product{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
 .product .price{font-family:"Archivo";font-size:28px;font-weight:800}
@@ -204,7 +204,7 @@ section{padding:38px 0}
 .mailrow{display:flex;gap:8px}.mailrow input{flex:1;min-height:52px;border-radius:999px;border:0;padding:12px 20px;min-width:0;color:#17233a}
 /* about */
 .about{display:grid;grid-template-columns:110px 1fr;gap:22px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;align-items:start}
-.avatar{width:110px;height:110px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-family:"Archivo";font-weight:900;font-size:40px}
+.avatar{width:110px;height:110px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:"Archivo";font-weight:900;font-size:40px}
 /* footer */
 footer{background:#0e2338;color:#c9d4e6;margin-top:40px;padding:44px 0 30px}
 footer a{color:#ffd9a8;text-decoration:none}
@@ -221,7 +221,7 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin:8px 0} footer li 
 .reader-body li{margin:7px 0}
 .keybox{background:var(--surface2);border-radius:12px;padding:20px 22px;margin:22px 0;font-family:"Public Sans";font-size:15.5px}
 /* SEO/AEO layout additions */
-.hero-center .eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-d);margin:0 0 14px}
+.hero-center .eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d);margin:0 0 14px}
 @media(prefers-color-scheme:dark){.hero-center .eyebrow{color:var(--gold)}}
 .hero-center h1 .kw{box-shadow:inset 0 -.35em 0 rgba(201,162,39,.45);padding:0 .03em}
 .byline{display:flex;align-items:center;gap:12px;margin:26px auto 0;max-width:520px;text-align:left}
@@ -231,7 +231,7 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin:8px 0} footer li 
 .tchip{font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 13px;color:var(--muted)}
 .tchip b{color:var(--ink)}
 .answer{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:22px 24px;box-shadow:var(--shadow);margin:30px 0 4px;text-align:left}
-.answer .k{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-d)}
+.answer .k{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d)}
 @media(prefers-color-scheme:dark){.answer .k{color:var(--gold)}}
 .answer h2{font-size:22px;margin:8px 0}
 .answer p{margin:0;color:var(--muted)}.answer p b{color:var(--ink)}
@@ -245,18 +245,18 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin:8px 0} footer li 
 .cl-links{display:grid;grid-template-columns:1fr 1fr;gap:2px 26px}
 .cl-links a{display:flex;gap:10px;align-items:baseline;background:none;border:0;padding:9px 8px;border-radius:8px;color:var(--ink);cursor:pointer;text-align:left;font-size:15.5px;width:100%;text-decoration:none}
 .cl-links a:hover{background:var(--surface2)}
-.cl-links .n{font-size:12px;font-weight:800;color:var(--orange-d);flex:none;min-width:44px}
+.cl-links .n{font-size:12px;font-weight:800;color:var(--gold-d);flex:none;min-width:44px}
 @media(prefers-color-scheme:dark){.cl-links .n{color:var(--gold)}}
 .cl-links small{display:block;color:var(--muted);font-size:13px}
 .cl-links .pl{font-weight:700}
 .policy{list-style:none;margin:16px 0 0;padding:0}
 .policy li{padding:9px 0 9px 30px;position:relative;border-top:1px solid var(--line);font-size:15.5px}
-.policy li::before{content:"";position:absolute;left:2px;top:16px;width:14px;height:8px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+.policy li::before{content:"";position:absolute;left:2px;top:16px;width:14px;height:8px;border-left:3px solid var(--gold);border-bottom:3px solid var(--gold);transform:rotate(-45deg)}
 .faq{max-width:820px;margin:0 auto;text-align:left}
 .faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:4px 20px}
 .faq summary{font-family:"Archivo";font-weight:700;font-size:16.5px;cursor:pointer;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:44px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-size:22px;color:var(--orange-d);flex:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--gold-d);flex:none}
 @media(prefers-color-scheme:dark){.faq summary::after{color:var(--gold)}}
 .faq details[open ] summary::after{content:"–"}
 .faq details p{margin:0 0 16px;color:var(--muted)}
@@ -269,7 +269,7 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin:8px 0} footer li 
 .art-meta{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:18px 0 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
 .art-meta b{color:var(--ink)}
 .direct{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:22px 24px;margin:24px 0 6px;box-shadow:var(--shadow);max-width:820px}
-.direct .k{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-d)}
+.direct .k{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d)}
 @media(prefers-color-scheme:dark){.direct .k{color:var(--gold)}}
 .direct p{font-family:"Lora",serif;font-size:18.5px;margin:10px 0 0}
 .art-grid{display:grid;grid-template-columns:225px minmax(0,1fr) 290px;gap:34px;align-items:start;margin-top:16px}
@@ -282,7 +282,7 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin:8px 0} footer li 
 .side-card h4{font-family:"Archivo";font-size:16px;margin:0 0 8px}
 .side-card p{font-size:14px;color:var(--muted);margin:0 0 12px}
 .side-card a.rel,.side-card span.rel{display:block;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:10px 0;text-align:left;cursor:pointer;color:var(--ink);font-size:14.5px;font-weight:600;text-decoration:none}
-.side-card a.rel:hover{color:var(--orange-d)}
+.side-card a.rel:hover{color:var(--gold-d)}
 .side-card span.rel.cur{color:var(--muted);cursor:default;font-weight:700}
 .pin{text-decoration:none}
 .about-trust{grid-template-columns:300px 1fr;align-items:center}
@@ -297,7 +297,7 @@ footer ul{list-style:none;margin:0;padding:0} footer li{margin:8px 0} footer li 
 .tree>ul{border:0;padding:0}.tree li{margin:9px 0}.tree b{font-family:"Archivo"}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.step .n{width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-family:"Archivo";font-weight:900;font-size:19px;margin-bottom:12px}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-family:"Archivo";font-weight:900;font-size:19px;margin-bottom:12px}
 .step h3{font-size:18px;margin-bottom:8px}.step p,.step li{font-size:14.5px;color:var(--muted)} .step ul{padding-left:18px;margin:8px 0}
 code,pre{font-family:ui-monospace,Menlo,monospace}
 pre{background:#0e2338;color:#ffd9a8;border-radius:12px;padding:18px;overflow-x:auto;font-size:13.5px;line-height:1.55}
@@ -305,7 +305,7 @@ table{width:100%;border-collapse:collapse;background:var(--surface);border:1px s
 th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
 th{background:var(--surface2);font-family:"Archivo"}
 .checklist{list-style:none;padding:0}.checklist li{padding:12px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:8px 0;font-size:15px}
-.checklist li::before{content:"☐ ";font-weight:800;color:var(--orange)}
+.checklist li::before{content:"☐ ";font-weight:800;color:var(--gold)}
 .view{display:none}.view.on{display:block}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:#0e2338;color:#fff;padding:14px 22px;border-radius:999px;font-weight:600;z-index:99;transition:transform .3s;max-width:92vw;text-align:center;font-size:14.5px}
 .toast.show{transform:translateX(-50%) translateY(0)}
@@ -330,35 +330,102 @@ th{background:var(--surface2);font-family:"Archivo"}
 .navlinks a.nav-sub:hover{background:#ad8a1d;color:#fff}
 .about img{width:100%;height:auto;border-radius:12px;display:block}
 .tldr{background:var(--surface2);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:20px 22px;margin:24px 0 6px;max-width:820px}
-.tldr .k{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-d)}
+.tldr .k{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d)}
 @media (prefers-color-scheme:dark){.tldr .k{color:var(--gold)}}
 .tldr p{font-family:'Lora',serif;font-size:17.5px;margin:8px 0 0}
 .sources{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;font-size:15px;color:var(--muted)}
 .sources b{color:var(--ink)}
+
+/* v4 additions: scenario/mistakes/callout + 3-col related + dark-mode contrast fixes */
+.mistakes{list-style:none;padding:0;margin:14px 0}
+.mistakes li{padding:10px 0 10px 28px;position:relative;border-bottom:1px solid var(--line);font-size:15.5px}
+.mistakes li::before{content:"\2717";position:absolute;left:2px;top:11px;color:var(--gold);font-weight:800}
+.callout{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:20px 22px;margin:24px 0}
+.rel-grid{grid-template-columns:repeat(3,1fr)}
+@media(max-width:640px){.rel-grid{grid-template-columns:1fr}}
+@media(prefers-color-scheme:dark){.btn-n{color:#0e2338!important}.chip.on{color:#0e2338!important}.btn-o{color:#0e2338!important}}
+
+/* v4 site chrome: navy header + hamburger + search (shared by all pages) */
+header.site{background:#0e2338!important;border-bottom:1px solid #22314e}
+.site .logo{color:#fff!important}
+.site .navlinks a{color:#eef2f8!important}
+.site .navlinks a:hover{background:rgba(255,255,255,.12)!important}
+.hamb{display:none;background:none;border:1px solid rgba(255,255,255,.35);border-radius:8px;min-height:44px;min-width:44px;font-size:20px;color:#fff;cursor:pointer;margin-left:auto}
+.nav-search{background:none;border:0;cursor:pointer;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px}
+.nav-search svg{width:20px;height:20px;stroke:#eef2f8;fill:none;stroke-width:2;stroke-linecap:round}
+.nav-search:hover{background:rgba(255,255,255,.12)}
+@media(max-width:640px){
+.hamb{display:inline-flex;align-items:center;justify-content:center}
+.navlinks{display:none!important;width:100%;flex-direction:column;align-items:stretch}
+.navlinks.open{display:flex!important}
+.navlinks a,.navlinks button{justify-content:flex-start}
+}
+@media(prefers-color-scheme:dark){
+header.site{background:#0e2338!important}
+}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need a budget if I earn very little?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — more so, not less. On a low income there is no slack to absorb mistakes, so the budget's job is protection: a $500 cushion, capped wants, and no surprise bill becoming card debt. Our paycheck-to-paycheck guide is written for exactly this situation, and our save-money-fast guide lists 27 changes ranked by dollars per hour."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I pay off debt or save first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Minimum payments always, then the $500 starter emergency fund, then extra debt payments, then grow the fund to $1,000 and beyond. The fund first is not about maths — it is about stopping the next emergency from becoming new debt. The full comparison of the two debt methods is in our snowball vs avalanche guide, worked on the same $5,000 of debt both ways."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long until budgeting feels normal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "About three months. Month one is data collection, month two is adjustment, and by month three the payday review takes ten minutes and the numbers stop surprising you. If it still feels like a chore after three months, the method is wrong, not you — try a simpler one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the one thing to do today?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Write down your take-home pay and last month's spending from your bank statement, then move $25 to a separate savings account. That is a budget started: one true number, one honest look, one automatic habit. Everything else in this guide is refinement."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<div class="topbar">Free: the 1-page Monthly Budget Template — enter your email below and we’ll send it to you ↓</div>
 <header class="site">
   <div class="wrap nav">
-    <a class="logo" href="/"><span class="logo-mark"><picture><source srcset="logo-mark-dark.png" media="(prefers-color-scheme: dark)"><img src="logo-mark-light.png" alt="Costly Habits logo" width="46" height="46"></picture></span><span>Costly Habits</span></a>
-    <nav class="navlinks" aria-label="Main">
-      <a href="/#articles" class="active" aria-current="page">Blog</a>
+    <a class="logo" href="/"><span class="logo-mark"><img src="logo-mark-dark.png" alt="Costly Habits logo" width="46" height="46"></span><span>Costly Habits</span></a>
+    <button class="hamb" id="hamb" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="navlinks" id="navlinks" aria-label="Main">
+      <a href="/#articles">Guides</a>
       <a href="/#goals">Goals</a>
-      <a href="/#calcstrip">Tools</a>
+      <a href="/#calcstrip">Calculator</a>
       <a href="/#about">About</a>
-      <a href="/#contact">Contact</a>
-      <a class="btn btn-gold nav-sub" href="/#leadmagnet">Subscribe</a>
+      <button class="nav-search" id="navSearch" aria-label="Search guides"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg></button>
     </nav>
   </div>
 </header>
 <main><div class="wrap" style="padding-top:28px">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">›</span><a href="/#clusters">Monthly Budgeting</a><span class="sep">›</span><span aria-current="page">How to Budget for Beginners in the US: The Complete 2026 Guide</span></nav>
-<div class="art-head"><span class="tag">Monthly Budgeting · Guide #1 of 16</span><h1>How to Budget for Beginners in the US: The Complete 2026 Guide</h1><p class="dek" style="font-family:'Lora',serif;font-size:20px;color:var(--muted);margin:0">The pillar guide: pick a method, build your first monthly budget, and keep it running past week two.</p>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">›</span><a href="/#cluster-a">Start your first budget</a><span class="sep">›</span><span aria-current="page">How to Budget for Beginners in the US: The Complete 2026 Guide</span></nav>
+<div class="art-head"><span class="tag">Start your first budget · Guide #1 of 17</span><h1>How to Budget for Beginners in the US: The Complete 2026 Guide</h1><p class="dek" style="font-family:'Lora',serif;font-size:20px;color:var(--muted);margin:0">The pillar guide: pick a method, build your first monthly budget, and keep it running past week two.</p>
 <div class="art-meta"><span>By <b>Muhammad Tashfeen Hassan</b> · 18 years in banking</span><span>Last updated: <b>4 December 2026</b></span><span><b>17 min</b> read</span></div></div>
 <div class="direct"><span class="k">The direct answer — first, always</span><p>A beginner budget has three jobs: write down your real take-home pay, give every dollar one job before the month starts, and move savings out on payday before spending starts. Start with the 50/30/20 split — 50% needs, 30% wants, 20% savings and extra debt payments — then bend it to fit your real rent. On $3,000 take-home pay that is $1,500 for needs, $900 for wants and $600 for savings, worked line by line below. Build a $500 emergency cushion first, review the budget for ten minutes every payday, and expect month one to be messy: it is data collection, not a test.</p></div>
 <div class="tldr"><span class="k">TL;DR — the short version</span><p>A budget is a plan you make on payday, not a punishment. Pick one method, split your real take-home pay into needs, wants and savings, start with a $500 emergency cushion, and review it for 10 minutes every payday.</p></div>
-<div class="art-grid"><aside class="toc" aria-label="Table of contents"><h4>On this page</h4><a href="#sec-1">What is a budget, really?</a><a href="#sec-2">Before you budget: find your real take-home pay</a><a href="#sec-3">The 4 beginner methods, honestly compared</a><a href="#sec-4">The 50/30/20 rule on a real $3,000 month — worked line by line</a><a href="#sec-5">What if your needs cost more than 50%?</a><a href="#sec-6">Your first budget in 5 steps</a><a href="#sec-7">The $500 starter emergency fund comes first</a><a href="#sec-8">7 beginner mistakes that kill budgets in week two</a><a href="#sec-9">How much should I save first?</a><a href="#sec-10">How to keep it alive: the 10-minute payday review</a><a href="#sec-11">When should you switch methods?</a><a href="#sec-12">Frequently asked questions</a><a href="#sec-13">The bottom line</a></aside>
+<div class="art-grid"><aside class="toc" aria-label="Table of contents"><h4>On this page</h4><a href="#sec-1">What is a budget, really?</a><a href="#sec-2">Before you budget: find your real take-home pay</a><a href="#sec-3">The 4 beginner methods, honestly compared</a><a href="#sec-4">The 50/30/20 rule on a real $3,000 month — worked line by line</a><a href="#sec-5">What if your needs cost more than 50%?</a><a href="#sec-6">Your first budget in 5 steps</a><a href="#sec-7">The $500 starter emergency fund comes first</a><a href="#sec-8">7 beginner mistakes that kill budgets in week two</a><a href="#sec-9">How much should I save first?</a><a href="#sec-10">How to keep it alive: the 10-minute payday review</a><a href="#sec-11">When should you switch methods?</a><a href="#sec-scenario">If your situation is different</a><a href="#sec-calc">Run your own numbers</a><a href="#sec-12">Frequently asked questions</a><a href="#sec-13">The bottom line</a></aside>
 <div class="reader-body" style="font-family:'Lora',serif;font-size:18.5px;min-width:0">
 <h2 id="sec-1">What is a budget, really?</h2>
 <p>A budget is not a punishment, and it is not a diet. It is a plan you make once — on payday, when the money actually arrives — so you do not have to make a hundred small money decisions every day. Without a plan, every purchase is a fresh decision, and decisions made tired, hungry or bored are how money leaks. With a plan, the decisions are already made: the rent is covered, the savings moved, and what is left is genuinely yours to spend without guilt.</p>
@@ -409,6 +476,11 @@ th{background:var(--surface2);font-family:"Archivo"}
 <h2 id="sec-11">When should you switch methods?</h2>
 <p>Give any method three full months before judging it. The first month is setup, the second is adjustment, and only the third shows you what the method really costs in effort. Switch when the method fights your life rather than fitting it: if you hate tracking every category, zero-based will never work for you and 50/30/20 will. If 50/30/20 feels too loose and money still leaks, envelope caps on the two worst categories will tighten it without a full rebuild. If your income changes every month, the baseline-month system in our <a href="/budget-with-irregular-income.html">irregular income guide</a> replaces the fixed percentages entirely.</p>
 <p>Switching methods is fine. Switching every fortnight is not. The method is not the goal — the goal is a budget that is still running in six months, with a growing emergency fund and shrinking debt. Whatever keeps that alive is the right method for you.</p>
+<h2 id="sec-scenario">If your situation is different</h2>
+<p>One guide can’t cover every situation. Here is how this advice bends when yours doesn’t match the standard case:</p>
+<div class="tscroll"><table><tr><th>Situation</th><th>What changes</th></tr><tr><td>Your needs cost more than 50%</td><td>Bend the rule, don't abandon it: protect a savings floor first, then attack one big need per quarter. On $2,400 take-home with $1,400 rent, needs are already at 58% before food.</td></tr><tr><td>Income changes every month</td><td>Use the lowest recent month as your planning income and run the buffer system — the irregular-income guide builds it in full.</td></tr><tr><td>Paid twice a month</td><td>Split the month in two: half the fixed bills and half the savings move on each payday. The $2,800 example in this library is paid exactly this way.</td></tr></table></div>
+<h2 id="sec-calc">Run your own numbers</h2>
+<div class="callout"><p>This guide works $3,000 take-home pay line by line. Run your own figure through the same split — the calculator on the homepage shows needs, wants and savings for any take-home pay. <a href="/#calcstrip?income=3000">Open the 50/30/20 calculator →</a></p></div>
 <h2 id="sec-12">Frequently asked questions</h2>
 <p><b>Do I need a budget if I earn very little?</b> Yes — more so, not less. On a low income there is no slack to absorb mistakes, so the budget's job is protection: a $500 cushion, capped wants, and no surprise bill becoming card debt. Our <a href="/start-saving-paycheck-to-paycheck.html">paycheck-to-paycheck guide</a> is written for exactly this situation, and our <a href="/save-money-fast-on-a-low-income.html">save-money-fast guide</a> lists 27 changes ranked by dollars per hour.</p>
 <p><b>Should I pay off debt or save first?</b> Minimum payments always, then the $500 starter emergency fund, then extra debt payments, then grow the fund to $1,000 and beyond. The fund first is not about maths — it is about stopping the next emergency from becoming new debt. The full comparison of the two debt methods is in our <a href="/debt-snowball-vs-avalanche.html">snowball vs avalanche guide</a>, worked on the same $5,000 of debt both ways.</p>
@@ -419,20 +491,21 @@ th{background:var(--surface2);font-family:"Archivo"}
 <p>Your next step is the cluster below: the 50/30/20 guide for the rule in full, the $2,800 month for a second worked example, and the irregular income guide if your pay changes month to month. And if you want the whole system on one page, the free template is in our <a href="/monthly-budget-template.html">monthly budget template guide</a> — print it, fill it in by hand, and start tonight.</p><div class="sources"><p><b>Check it yourself — official sources.</b> Where the numbers come from: the <a href="https://www.federalreserve.gov/publications/report-economic-well-being-us-households.htm" target="_blank" rel="noopener">Federal Reserve&rsquo;s annual household survey</a> shows how American families actually spend and save, and the <a href="https://www.irs.gov/individuals/tax-withholding-estimator" target="_blank" rel="noopener">IRS Tax Withholding Estimator</a> confirms the take-home pay your budget is built on.</p></div></div>
 <div class="side-stack">
 <aside class="side-card"><h4>Run your own number</h4><p>The free 50/30/20 calculator splits any paycheck in seconds — one input, your numbers out.</p><a class="btn btn-gold" style="min-height:44px;padding:9px 18px;font-size:14.5px" href="/#calcstrip">Open the calculator</a></aside>
-<aside class="side-card"><h4>About the author</h4><p><b style="color:var(--ink)">Muhammad Tashfeen Hassan</b> — 18 years in banking. Every guide is written, numbered and review-dated by him; statistics are cited to the Federal Reserve, CFPB or IRS in the text.</p><a class="btn btn-g" style="min-height:44px;padding:9px 18px;font-size:14.5px" href="/#about">About &amp; editorial policy</a></aside>
-<aside class="side-card"><h4>Same cluster: Monthly Budgeting</h4><span class="rel cur" aria-current="page">How to Budget for Beginners in the US: The Complete 2026 Guide · Pillar guide (you are here)</span><a class="rel" href="/50-30-20-budget-rule.html">The 50/30/20 Budget Rule Explained With a Real $3,000 Example</a><a class="rel" href="/monthly-budget-example-2800.html">A Monthly Budget Example: $2,800 a Month, Line by Line</a><a class="rel" href="/budget-with-irregular-income.html">How to Budget With Irregular Income (Freelancers &amp; Gig Workers)</a></aside>
+<aside class="side-card"><h4>About the author</h4><div class="avatar">MT</div><p><b style="color:var(--ink)">Muhammad Tashfeen Hassan</b> — 18 years in banking. Every guide is written, numbered and review-dated by him; statistics are cited to the Federal Reserve, CFPB or IRS in the text.</p><a class="btn btn-g" style="min-height:44px;padding:9px 18px;font-size:14.5px" href="/#about">About &amp; editorial policy</a></aside>
+
 <aside class="side-card"><h4>Save this guide</h4><p>Every guide ships with fresh pins on the Costly Habits boards — Budgeting for Beginners, Debt-Free Living, Money Saving Tips, Emergency Fund.</p><a class="btn btn-n" style="min-height:44px;padding:9px 18px;font-size:14.5px" href="https://www.pinterest.com/costlyhabits/" target="_blank" rel="noopener">Follow on Pinterest</a></aside>
 </div></div>
-<section style="margin-top:34px"><div class="sec-head"><div><span class="tag">Keep reading</span><h2 style="margin-top:8px">Next in this cluster</h2></div></div><div class="grid" style="grid-template-columns:1fr 1fr"><a class="card" href="/50-30-20-budget-rule.html" data-c="Budgeting" data-kw="The 50/30/20 Budget Rule Explained With a Real $3,000 Example The standard beginner framework, worked line by line on a real $3,000 take-home pay. 50/30/20 budget example $3,000 a month Budgeting"><div class="card-art" style="background:#0f766e">02</div><div class="card-body"><span class="tag">Budgeting</span><h3>The 50/30/20 Budget Rule Explained With a Real $3,000 Example</h3><p>The standard beginner framework, worked line by line on a real $3,000 take-home pay.</p><div class="meta"><span>⏱ 8 min read</span><span>Guide #2 of 16</span></div></div></a><a class="card" href="/monthly-budget-example-2800.html" data-c="Budgeting" data-kw="A Monthly Budget Example: $2,800 a Month, Line by Line A complete worked example on $2,800 take-home — every category, including where it breaks and the fix. real monthly budget example $2,800 Budgeting"><div class="card-art" style="background:#c2410c">13</div><div class="card-body"><span class="tag">Budgeting</span><h3>A Monthly Budget Example: $2,800 a Month, Line by Line</h3><p>A complete worked example on $2,800 take-home — every category, including where it breaks and the fix.</p><div class="meta"><span>⏱ 8 min read</span><span>Guide #13 of 16</span></div></div></a></div></section>
+<section style="margin-top:34px"><div class="sec-head"><div><span class="tag">Keep reading</span><h2 style="margin-top:8px">Next in this cluster</h2></div></div><div class="grid rel-grid"><a class="card" href="/50-30-20-budget-rule.html" data-c="Budgeting" data-kw="The 50/30/20 Budget Rule Explained With a Real $3,000 Example The standard beginner framework, worked line by line on a real $3,000 take-home pay. Budgeting"><div class="card-art" style="background:#0e2338">02</div><div class="card-body"><span class="tag">Budgeting</span><h3>The 50/30/20 Budget Rule Explained With a Real $3,000 Example</h3><p>The standard beginner framework, worked line by line on a real $3,000 take-home pay.</p><div class="meta"><span>⏱ 8 min read</span><span>Guide #2 of 17</span></div></div></a><a class="card" href="/monthly-budget-example-2800.html" data-c="Budgeting" data-kw="A Monthly Budget Example: $2,800 a Month, Line by Line A complete worked example on $2,800 take-home — every category, including where it breaks and the fix. Budgeting"><div class="card-art" style="background:#0e2338">13</div><div class="card-body"><span class="tag">Budgeting</span><h3>A Monthly Budget Example: $2,800 a Month, Line by Line</h3><p>A complete worked example on $2,800 take-home — every category, including where it breaks and the fix.</p><div class="meta"><span>⏱ 8 min read</span><span>Guide #13 of 17</span></div></div></a><a class="card" href="/save-money-fast-on-a-low-income.html" data-c="Saving" data-kw="How to Save Money Fast on a Low Income: 27 Things That Actually Work No &#x27;skip the coffee&#x27; filler — 27 specific cuts and swaps ranked by dollars saved per hour of effort. Saving"><div class="card-art" style="background:#0e2338">03</div><div class="card-body"><span class="tag">Saving</span><h3>How to Save Money Fast on a Low Income: 27 Things That Actually Work</h3><p>No 'skip the coffee' filler — 27 specific cuts and swaps ranked by dollars saved per hour of effort.</p><div class="meta"><span>⏱ 11 min read</span><span>Guide #3 of 17</span></div></div></a></div></section>
 </div></main>
 <footer id="contact"><div class="wrap">
   <div class="f-grid">
     <div><img src="logo-full-dark.png" alt="Costly Habits" style="width:150px;height:auto;display:block;margin-bottom:14px"><p style="margin:0;font-size:14.5px">Small money mistakes. Big costs.<br>Budgeting for beginners, with real numbers.</p><div class="follow-links"><a href="https://www.pinterest.com/costlyhabits/" target="_blank" rel="noopener">Pinterest</a><a href="https://www.youtube.com/@TheCostlyHabits" target="_blank" rel="noopener">YouTube</a><a href="https://facebook.com/people/Costly-Habits/61595249531009/" target="_blank" rel="noopener">Facebook</a></div></div>
-    <div><h4>Clusters</h4><ul><li><a href="/#articles" data-filter="Budgeting">Budgeting</a></li><li><a href="/#articles" data-filter="Saving">Saving</a></li><li><a href="/#articles" data-filter="Debt">Debt</a></li><li><a href="/#articles" data-filter="Tools">Tools &amp; Apps</a></li></ul></div>
-    <div><h4>Site</h4><ul><li><a href="/publish-guide.html">Structure &amp; Publish Guide</a></li><li><a href="/how-to-budget-for-beginners.html">Start: Pillar Guide</a></li><li><a href="/monthly-budget-template.html">Free Template</a></li></ul></div>
+    <div><h4>Clusters</h4><ul><li><a href="/#cluster-a">Start your first budget</a></li><li><a href="/#cluster-b">When money is tight</a></li><li><a href="/#cluster-c">Get out of debt</a></li><li><a href="/#cluster-d">Save &amp; automate</a></li></ul></div>
+    <div><h4>Site</h4><ul><li><a href="/#calcstrip">50/30/20 Calculator</a></li><li><a href="/how-to-budget-for-beginners.html">Start: Pillar Guide</a></li><li><a href="/monthly-budget-template.html">Free Template</a></li><li><a href="/publish-guide.html">Structure &amp; Publish Guide</a></li></ul></div>
     <div><h4>Trust</h4><ul><li><a href="/#about">About &amp; Editorial Policy</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/#contact">Disclaimer</a></li></ul></div>
   </div>
-  <div class="disclaimer">Costly Habits is educational content, not individual financial, tax or legal advice. Figures marked as research ranges are planning estimates from the sources cited in the Publish Guide, not guarantees of earnings. Affiliate disclosure: some outbound links are affiliate links; we may earn a commission at no extra cost to you. © 2026 Costly Habits.</div>
+  <div class="disclaimer">Costly Habits is educational content, not individual financial, tax or legal advice. Figures marked as research ranges are planning estimates from the sources cited in the Publish Guide, not guarantees of earnings. Affiliate disclosure: some outbound links are affiliate links; we may earn a commission at no extra cost to you. Privacy: we collect only the email you give us for the free template; we never sell it or share it. Terms: the guides are free to read and share with attribution; do not republish full guides. Site last updated: 4 December 2026. © 2026 Costly Habits.</div>
 </div></footer>
+<script>document.getElementById('hamb').addEventListener('click',function(){var n=document.getElementById('navlinks');var open=n.classList.toggle('open');document.getElementById('hamb').setAttribute('aria-expanded',open)});document.getElementById('navSearch').addEventListener('click',function(){location.href='/#articles'});</script>
 </body>
 </html>
