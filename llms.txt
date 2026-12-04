@@ -1,0 +1,39 @@
+# Costly Habits
+
+> Budgeting for beginners in plain English. 17 step-by-step guides with real-dollar worked examples, a 50/30/20 budget calculator and a free monthly budget template. Written and reviewed by Muhammad Tashfeen Hassan, 18 years in banking. Small money mistakes. Big costs.
+
+## Pages
+
+- [Home](https://costlyhabitsblog.netlify.app/): budgeting for beginners — start here.
+- [All 17 Guides](https://costlyhabitsblog.netlify.app/guides.html): every guide, searchable, grouped by topic.
+- [Money Goals](https://costlyhabitsblog.netlify.app/goals.html): eight goals, each linked to the guides that get you there.
+- [50/30/20 Budget Calculator](https://costlyhabitsblog.netlify.app/calculator.html): split any paycheck into needs, wants and savings.
+- [About](https://costlyhabitsblog.netlify.app/about.html): who writes Costly Habits and how the guides are checked.
+- [FAQ](https://costlyhabitsblog.netlify.app/faq.html): straight answers to beginner budgeting questions.
+
+## Guides
+
+- [How to Budget for Beginners in the US: The Complete 2026 Guide](https://costlyhabitsblog.netlify.app/how-to-budget-for-beginners.html): the pillar guide — pick a method, build the first month, keep it running past week two.
+- [The 50/30/20 Budget Rule Explained With a Real $3,000 Example](https://costlyhabitsblog.netlify.app/50-30-20-budget-rule.html): split any paycheck into needs, wants and savings, worked line by line.
+- [How to Save Money Fast on a Low Income: 27 Things That Actually Work](https://costlyhabitsblog.netlify.app/save-money-fast-on-a-low-income.html)
+- [How to Start Saving Money When You Live Paycheck to Paycheck](https://costlyhabitsblog.netlify.app/start-saving-paycheck-to-paycheck.html)
+- [Monthly Budget Template for Beginners (Free Printable + Paid Spreadsheet)](https://costlyhabitsblog.netlify.app/monthly-budget-template.html)
+- [5 Budgeting Spreadsheets for Beginners, Compared (Free + Paid)](https://costlyhabitsblog.netlify.app/budgeting-spreadsheets-compared.html)
+- [How to Build an Emergency Fund on a Low Income ($500, Then $1,000)](https://costlyhabitsblog.netlify.app/build-an-emergency-fund.html)
+- [Sinking Funds for Beginners: What They Are + 12 Examples](https://costlyhabitsblog.netlify.app/sinking-funds-for-beginners.html)
+- [How to Budget With Irregular Income (Freelancers & Gig Workers)](https://costlyhabitsblog.netlify.app/budget-with-irregular-income.html)
+- [Debt Snowball vs Avalanche: The Same $5,000 Debt, Both Ways](https://costlyhabitsblog.netlify.app/debt-snowball-vs-avalanche.html)
+- [How to Save Money for a Trip (Without Stopping Your Emergency Fund)](https://costlyhabitsblog.netlify.app/save-money-for-a-trip.html)
+- [7 Budgeting Apps for Beginners in 2026 — and How We Test Each One](https://costlyhabitsblog.netlify.app/best-budgeting-apps-for-beginners.html)
+- [A Monthly Budget Example: $2,800 a Month, Line by Line](https://costlyhabitsblog.netlify.app/monthly-budget-example-2800.html)
+- [ChatGPT Prompts for Budgeting: Plan Your Month in 20 Minutes](https://costlyhabitsblog.netlify.app/chatgpt-prompts-for-budgeting.html)
+- [The 30-Day No-Spend Challenge: Rules, Tracker + What I Learned](https://costlyhabitsblog.netlify.app/30-day-no-spend-challenge.html)
+- [How to Stop Impulse Buying: 15 Tricks That Actually Work](https://costlyhabitsblog.netlify.app/stop-impulse-buying.html)
+- [How to Budget for Christmas Without Going Into Debt](https://costlyhabitsblog.netlify.app/christmas-budget-without-debt.html): an $800 plan for gifts, food, travel and decor.
+
+## About
+
+- Author: Muhammad Tashfeen Hassan (18 years in banking). Every guide is written, numbered and review-dated by him; statistics are cited to the Federal Reserve, CFPB and IRS.
+- Contact: Costlyhabits84@gmail.com
+- YouTube: https://www.youtube.com/@TheCostlyHabits
+- Pinterest: https://www.pinterest.com/costlyhabits/

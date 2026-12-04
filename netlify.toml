@@ -30,5 +30,5 @@
 
 [[redirects]]
   from = "/template"
-  to = "/#articles"
+  to = "/monthly-budget-template.html"
   status = 301
