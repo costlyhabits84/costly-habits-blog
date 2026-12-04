@@ -1,0 +1,40 @@
+# Costly Habits - robots.txt
+# Search + AI-answer crawlers: allowed. Training crawlers: blocked.
+# (aeo-geo skill, balanced config for a publisher/blog)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://costlyhabitsblog.netlify.app/sitemap.xml
