@@ -159,6 +159,14 @@
 
 - [HSA Explained for Beginners](https://costlyhabitsblog.netlify.app/hsa-explained-for-beginners.html)
 
+- [$5,000 Savings Challenge](https://costlyhabitsblog.netlify.app/5000-savings-challenge.html)
+
+- [How Much Should I Save Each Month](https://costlyhabitsblog.netlify.app/how-much-should-i-save-each-month.html)
+
+- [Compound Interest Explained](https://costlyhabitsblog.netlify.app/compound-interest-explained.html)
+
+- [How Credit Card Interest Is Calculated](https://costlyhabitsblog.netlify.app/how-credit-card-interest-is-calculated.html)
+
 ## Store
 
 - [Costly Habits Ebook Store](https://costlyhabits.netlify.app/): money, banking and AI ebooks, Easypaisa in Pakistan
